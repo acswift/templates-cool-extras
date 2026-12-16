@@ -11,27 +11,26 @@ First, **stare at this text for as long as it takes** to burn it into your retin
 
 ![](images/templates-text.jpg)
 
-Can't unsee it? We can continue…
+When you can't unsee it, we can continue…
 
 ---
 
-Illustrator templates are great for creating business cards, video titles, a flyer — right?
+Illustrator templates are for creating business cards, video titles, a flyer — right?
 
-WRONG. You can EASILY change the dimensions of a file.
+### WRONG. You can EASILY change the dimensions of a file.
 
-Illustrator templates are GREAT because they unlock EXTRA PREFERENCES:
+Illustrator templates are great because they unlock **extra preferences**:
 
 - text styles
 - graphic styles
 - swatch collections
 - document background color
-- guides and guide colors
+- custom guides
+- guide colors
 - frequently-used artwork
-- notes or instructions
+- helpful notes or instructions
 - ruler origin (0, 0 point)
 - layer names and colors
-- initial document size
-- more useful guides
 - grid settings
 
 You *can* use templates to get preset document dimensions, but the real benefit is getting everything *else* set up right.
@@ -40,11 +39,15 @@ You *can* use templates to get preset document dimensions, but the real benefit 
 ## Sections of this Page
 
 - Intro
-- Using a Template
-- Using these Templates
-- Create Your Own Template
-- Document Background Color
-- Nicer Swatches
+- [What's a Template?](#whats-a-template)
+- [Using a Template](#using-a-template)
+- [Using these Templates](#using-these-templates)
+- [Create Your Own Template](#creating-a-templates)
+
+See also these two pages:
+- [Document Background Color](background-color.md)
+- [Nicer Swatches](swatches.md)
+- [Document Profiles](document-profiles.md)
 
 ---
 ## What's a Template?
