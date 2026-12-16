@@ -36,7 +36,7 @@ Illustrator templates are great because they unlock **extra preferences**:
 You *can* use templates to get preset document dimensions, but the real benefit is getting everything *else* set up right.
 
 ---
-## Sections of this Page
+## Table of Contents
 
 - Intro
 - [What's a Template?](#whats-a-template)
@@ -44,7 +44,7 @@ You *can* use templates to get preset document dimensions, but the real benefit 
 - [Using these Templates](#using-these-templates)
 - [Create Your Own Template](#creating-a-templates)
 
-See also these two pages:
+See also these pages for more detailed information:
 - [Document Background Color](background-color.md)
 - [Nicer Swatches](swatches.md)
 - [Document Profiles](document-profiles.md)
