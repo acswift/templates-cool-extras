@@ -60,9 +60,9 @@ The easiest way to install these templates is just to download them and either:
 1. and move them to the right folder
 2. replace the old templates folder with the downloaded folder
 
-Click [here](https://github.com/acswift/templates-cool-extras/archive/refs/heads/main.zip) to download these templates.
+**[Click here](https://github.com/acswift/templates-cool-extras/archive/refs/heads/main.zip) to download these templates.**
 
-Templates are kept in the Adobe Illustrator program folder with your applications.
+Templates are kept in the **Adobe Illustrator program folder** with your applications.
 
 They're in a subfolder called `cool-extras` then in a language specific folder:
 ```
@@ -77,70 +77,19 @@ An administrator password will be required.
 
 ## Link this Repository
 
-There are three ways to install:
-1. copy the templates found here to the existing templates folder
-2. replacing the existing templates folder with this repository
-3. storing this folder on your computer and creating a symlink to replace the existing templates folder
+If you're used to Github and you want to get updates as they appear, you can clone this repository and make it available to Illustrator with a **symlink**.
 
-> Instalation instructions, how to download a repo, copy files to correct folder
-
-Before continuing, rename the existing templates so you can get them back if needed:
-
-Navigate to:
 ```
-Adobe Illustrator 2027/
-└── Cool Extras/
-    └── en_US/ (depending on your system)
-        └── Templates/
+repoDir=#REPO DIRECTORY HERE
+templateDir=#EXISTING TEMPLATE DIRECTORY
+
+# back up original templates
+sudo mv $templateDir "$templateDir""-backup"
+
+# link this repository
+sudo ln -sf $repDir $templateDir 
 ```
-
-<details><summary>Copying Templates to the Existing Folder…</summary><br>
-</details>
-
-<details><summary>Replacing the Existing Templates Folder…e</summary><br>
-</details>
-
-<details><summary>A Symlink to this Repository</summary><br>
-</details>
-
-——— rename `Templates` to `Templates Backup`
-
-**Copying the entire repository**
-
-**Drag the real folder there while holding option**, which makes a copy instead of moving it.
-
-Illustrator then sees an ordinary folder, just as it does through your symlink. The Finder may ask for an admin password, since it's inside `/Applications`.
-
-The README instructions could be as short as this:
-
-1. on GitHub, click **Code > Download ZIP**, then double-click the file to unzip it
-2. in the Finder, open `/Applications/Adobe Illustrator 2026/Cool Extras.localized/en_US/Templates`
-3. hold **option** and drag the unzipped folder into it
-4. restart Illustrator, then choose **File > New from Template…**
-
-The `en_US` part changes with Illustrator's language, so tell people to look for their own language's folder.
-
-The catch is that a copy doesn't update itself when the repo changes. That matters to you, because you edit these templates and use them every day, so keep your symlink. Someone who just wants the templates can download them again.
-
-You could put the copy method first in the README, and the symlink below it as an option for people who use git and want updates with `git pull`. That's a common way to lay out install instructions: the easy way for everybody, then the one for developers.
-
-**Installing with a symlink** (you want to get updates as the repo is updated)
-```
-sudo ls
-```
-```
-sudo mv /Applications/Adobe\ Illustrator\ 2023/Cool\ Extras.localized/en_US/Templates /Applications/Adobe\ Illustrator\ 2023/Cool\ Extras.localized/en_US/Templates-Prev
-sudo mv /Applications/Adobe\ Illustrator\ 2024/Cool\ Extras.localized/en_US/Templates /Applications/Adobe\ Illustrator\ 2024/Cool\ Extras.localized/en_US/Templates-Prev
-sudo rm -rf /Applications/Adobe\ Illustrator\ 2023/Cool\ Extras.localized/en_US/Templates
-sudo rm -rf /Applications/Adobe\ Illustrator\ 2024/Cool\ Extras.localized/en_US/Templates
-```
-Symlink the new folder:
-```
-repo="Library/Mobile Documents/com~apple~CloudDocs/Repositories/templates-cool-extras"
-sudo ln -s ~/"$repo" /Applications/Adobe\ Illustrator\ 2023/Cool\ Extras.localized/en_US/Templates
-sudo ln -s ~/"$repo" /Applications/Adobe\ Illustrator\ 2024/Cool\ Extras.localized/en_US/Templates
-```
-
+You'll need to restart Illustrator to access the new templates.
 ---
 ## Included Templates
 
