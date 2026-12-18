@@ -18,7 +18,7 @@ When you can't unsee it, continue reading…
 
 Illustrator templates are for creating business cards, video titles, a flyer — right?
 
-**WRONG. You can EASILY change the dimensions of a file.**
+**WRONG.**
 
 Illustrator templates are great because they unlock **extra preferences**:
 
@@ -35,9 +35,9 @@ Illustrator templates are great because they unlock **extra preferences**:
 
 You *can* use templates to get preset document dimensions, but the real benefit is getting everything *else* set up right.
 
-> What's a Template?
+**What's a Template?**
 
-It's just an Illustrator file renamed from `.ai` to `.ait`.
+> It's just an Illustrator file renamed from `.ai` to `.ait`.
 
 ## Quick Links To...
 
