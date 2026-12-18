@@ -2,6 +2,8 @@ Why is this repo called `templates-cool-extras`?
 
 > To emphasize that templates go in the `cool extras` folder of the Illustrator application.
 
+<br>
+
 ![Pwika: SVG-based websites built in Adobe Illustrator](images/github_banner.png "Pwika: SVG-based websites built in Adobe Illustrator")
 
 # Illustrator Templates
