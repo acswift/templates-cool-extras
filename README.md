@@ -1,3 +1,7 @@
+## check table of contents links
+
+---
+
 Why is this repo called `templates-cool-extras`?
 
 > As a reminder that templates go in the `cool extras` folder of the Illustrator application.
@@ -79,17 +83,21 @@ An administrator password will be required.
 
 If you're used to Github and you want to get updates as they appear, you can clone this repository and make it available to Illustrator with a **symlink**.
 
-```
-repoDir=#REPO DIRECTORY HERE
-templateDir=#EXISTING TEMPLATE DIRECTORY
+```bash
+# clone this repository wherever you keep your projects
+cd ~/Repositories
+git clone https://github.com/acswift/templates-cool-extras.git
 
-# back up original templates
-sudo mv $templateDir "$templateDir""-backup"
+# change 2027 and en_US to match your version and language of Illustrator
+templates="/Applications/Adobe Illustrator 2027/Cool Extras.localized/en_US/Templates"
 
-# link this repository
-sudo ln -sf $repDir $templateDir 
+# keep the original templates, then link this repository in their place
+sudo mv "$templates" "$templates-backup"
+sudo ln -s "$PWD/templates-cool-extras" "$templates"
 ```
+
 You'll need to restart Illustrator to access the new templates.
+
 ---
 ## Included Templates
 
