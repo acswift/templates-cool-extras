@@ -2,9 +2,9 @@
 
 To remind you that templates are stored in the `cool extras` folder in your Illustrator application.
 
-# Illustrator Templates
-
 ![Pwika: SVG-based websites built in Adobe Illustrator](images/github_banner.png "Pwika: SVG-based websites built in Adobe Illustrator")
+
+# Illustrator Templates
 
 First, **stare at this text for as long as it takes** to burn it into your retinas:
 
