@@ -1,6 +1,6 @@
 Why is this repo called `templates-cool-extras`?
 
-> To emphasize that templates go in the `cool extras` folder of the Illustrator application.
+> As a reminder that templates go in the `cool extras` folder of the Illustrator application.
 
 <br>
 
@@ -12,7 +12,7 @@ First, **stare at this text for as long as it takes** to burn it into your retin
 
 ![](images/templates-text.jpg)
 
-When you can't unsee it, continue reading…
+*When you can't unsee it, continue reading…*
 
 ---
 
@@ -33,13 +33,13 @@ Illustrator templates are great because they unlock **extra preferences**:
 - layer names and colors
 - grid settings
 
-You *can* use templates to get preset document dimensions, but the real benefit is getting everything *else* set up right.
+You *can* use templates for preset document dimensions, but the real benefit is getting *everything else* set up right.
 
 **What's a Template?**
 
 > It's just an Illustrator file renamed from `.ai` to `.ait`
 
-## Quick Links To...
+**Table of Contents:**
 
 - [Intro](#illustrator-templates)
 - [Using a Template](#using-a-template)
