@@ -81,7 +81,7 @@ An administrator password will be required.
 
 ## Link this Repository
 
-If you're used to Github and you want to get updates as they appear, you can clone this repository and make it available to Illustrator with a **symlink**.
+You can clone this repository and make it available to Illustrator with a **symlink**.
 
 ```bash
 # clone this repository wherever you keep your projects
@@ -129,5 +129,3 @@ Creating a template is trivially easy:
 From now on, the new template will be available when you type **cmd-shift-N**.
 
 **Tip:** the template doesn't have to be an empty document. I often include logos, notes or other elements that I need on a regular basis.
-
-<https://www.youtube.com/watch?v=-nRfJ0_cdZQ>
