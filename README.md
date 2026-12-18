@@ -37,7 +37,7 @@ You *can* use templates to get preset document dimensions, but the real benefit 
 
 **What's a Template?**
 
-> It's just an Illustrator file renamed from `.ai` to `.ait`.
+> It's just an Illustrator file renamed from `.ai` to `.ait`
 
 ## Quick Links To...
 
@@ -51,7 +51,15 @@ Separate pages with more detailed information:
 - [Better Swatches](swatches.md)
 - [Document Profiles](document-profiles.md)
 
-## Installing these Templates
+## Installing these Templates (Easy)
+
+The easiest way to install these templates is just to download them andeither:
+1. and move them to the right folder
+2. replace the old templates folder with these templates
+
+![](https://files.pwika.com/images/templates-cool-extras/green-code-button.png)
+
+## Cloning the Repo
 
 There are three ways to install:
 1. copy the templates found here to the existing templates folder
