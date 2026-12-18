@@ -51,15 +51,26 @@ Separate pages with more detailed information:
 - [Better Swatches](swatches.md)
 - [Document Profiles](document-profiles.md)
 
-## Installing these Templates (Easy)
+## Download these Templates
 
-The easiest way to install these templates is just to download them andeither:
+The easiest way to install these templates is just to download them and either:
 1. and move them to the right folder
-2. replace the old templates folder with these templates
+2. replace the old templates folder with the downloaded folder
 
-![](https://files.pwika.com/images/templates-cool-extras/green-code-button.png)
+To download, click [here](https://github.com/acswift/templates-cool-extras/archive/refs/heads/main.zip)
 
-## Cloning the Repo
+Templates are kept in the Adobe Illustrator program folder with your applications, in a folder called `cool-extras` then in a language specific folder:
+```
+Adobe Illustrator 2027/
+└── Cool Extras/
+    └── en_US/ (depending on your system)
+        └── Templates/
+```
+You can either put things in the `Templates` folder or replace the entire folder.
+
+An administrator password will be required.
+
+## Symlink this Repository
 
 There are three ways to install:
 1. copy the templates found here to the existing templates folder
