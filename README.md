@@ -60,11 +60,11 @@ Separate pages with more detailed information:
 ---
 ## Download These Templates
 
+**[Click here](https://github.com/acswift/templates-cool-extras/archive/refs/heads/main.zip) to download.**
+
 The easiest way to install these templates is just to download them and either:
 1. and move them to the right folder
 2. replace the old templates folder with the downloaded folder
-
-**[Click here](https://github.com/acswift/templates-cool-extras/archive/refs/heads/main.zip) to download these templates.**
 
 Templates are kept in the **Adobe Illustrator program folder** with your applications.
 
