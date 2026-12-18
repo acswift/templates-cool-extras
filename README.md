@@ -39,11 +39,12 @@ You *can* use templates for preset document dimensions, but the real benefit is 
 
 > It's just an Illustrator file renamed from `.ai` to `.ait`
 
-**Table of Contents:**
+---
+## Table of Contents:**
 
 - [Intro](#illustrator-templates)
-- [Using a Template](#using-a-template)
-- [Installing these Templates](#installing-these-templates)
+- [Download Templates](#download-these-templates)
+- [Link This Repository](#link-this-repository)
 - [Creating Your Own Template](#creating-a-templates)
 
 Separate pages with more detailed information:
@@ -51,7 +52,8 @@ Separate pages with more detailed information:
 - [Better Swatches](swatches.md)
 - [Document Profiles](document-profiles.md)
 
-## Download these Templates
+---
+## Download These Templates
 
 The easiest way to install these templates is just to download them and either:
 1. and move them to the right folder
@@ -70,7 +72,7 @@ You can either put things in the `Templates` folder or replace the entire folder
 
 An administrator password will be required.
 
-## Symlink this Repository
+## Link this Repository
 
 There are three ways to install:
 1. copy the templates found here to the existing templates folder
