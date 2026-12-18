@@ -1,68 +1,60 @@
-
 > Why is this repo called `templates-cool-extras`?
 
 To remind you that templates are stored in the `cool extras` folder in your Illustrator application.
 
-![Pwika: SVG-based websites built in Adobe Illustrator](images/github_banner.png "Pwika: SVG-based websites built in Adobe Illustrator")
-
 # Illustrator Templates
+
+![Pwika: SVG-based websites built in Adobe Illustrator](images/github_banner.png "Pwika: SVG-based websites built in Adobe Illustrator")
 
 First, **stare at this text for as long as it takes** to burn it into your retinas:
 
 ![](images/templates-text.jpg)
 
-When you can't unsee it, we can continue…
+When you can't unsee it, continue reading…
 
 ---
 
 Illustrator templates are for creating business cards, video titles, a flyer — right?
 
-### WRONG. You can EASILY change the dimensions of a file.
+**WRONG. You can EASILY change the dimensions of a file.**
 
 Illustrator templates are great because they unlock **extra preferences**:
 
 - text styles
 - graphic styles
 - swatch collections
-- document background color
-- custom guides
-- guide colors
+- workspace background color
+- custom guides & guide colors
 - frequently-used artwork
-- helpful notes or instructions
+- helpful notes or reminders
 - ruler origin (0, 0 point)
 - layer names and colors
 - grid settings
 
 You *can* use templates to get preset document dimensions, but the real benefit is getting everything *else* set up right.
 
----
-## Table of Contents
+> What's a Template?
 
-- Intro
-- [What's a Template?](#whats-a-template)
+It's just an Illustrator file renamed from `.ai` to `.ait`.
+
+## Quick Links To...
+
+- [Intro](#illustrator-templates)
 - [Using a Template](#using-a-template)
-- [Using these Templates](#using-these-templates)
-- [Create Your Own Template](#creating-a-templates)
+- [Installing these Templates](#installing-these-templates)
+- [Creating Your Own Template](#creating-a-templates)
 
-See also these pages for more detailed information:
-- [Document Background Color](background-color.md)
-- [Nicer Swatches](swatches.md)
+Separate pages with more detailed information:
+- [Workspace Background Color](background-color.md)
+- [Better Swatches](swatches.md)
 - [Document Profiles](document-profiles.md)
 
----
-## What's a Template?
-
-It's just an Illustrator file with the extension changed from `.ai` to `.ait`.
-
----
-*[Skip to installation](#installation) if you don't want to read all my exciting prose*
-
-## Using these Templates
+## Installing these Templates
 
 There are three ways to install:
 1. copy the templates found here to the existing templates folder
-2. copy this entire repository to the `cool extras` folder
-3. create a symlink from this repository to the `cool extras` folder
+2. replacing the existing templates folder with this repository
+3. storing this folder on your computer and creating a symlink to replace the existing templates folder
 
 > Instalation instructions, how to download a repo, copy files to correct folder
 
@@ -70,11 +62,22 @@ Before continuing, rename the existing templates so you can get them back if nee
 
 Navigate to:
 ```
-Adobe Illustrator Folder
-— Cool Extras
-—— en_US (or whatever your language is)
-——— rename `Templates` to `Templates Backup`
+Adobe Illustrator 2027/
+└── Cool Extras/
+    └── en_US/ (depending on your system)
+        └── Templates/
 ```
+
+<details><summary>Copying Templates to the Existing Folder…</summary><br>
+</details>
+
+<details><summary>Replacing the Existing Templates Folder…e</summary><br>
+</details>
+
+<details><summary>A Symlink to this Repository</summary><br>
+</details>
+
+——— rename `Templates` to `Templates Backup`
 
 **Copying the entire repository**
 
